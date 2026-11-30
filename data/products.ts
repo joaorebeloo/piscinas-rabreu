@@ -20,6 +20,7 @@ export type Product = {
   category: ProductCategory;
   imageSrc: string;
   imageFileName?: string;
+  isNew?: boolean;
   copy: Record<Locale, ProductCopy>;
 };
 
@@ -247,27 +248,56 @@ function raielaCopy(): Record<Locale, ProductCopy> {
   return {
     pt: {
       name: "Raiela",
-      badge: "Novidade",
+      badge: "Piscina",
       description,
       imageAlt: "Piscina Raiela",
     },
     en: {
       name: "Raiela",
-      badge: "New",
+      badge: "Pool",
       description,
       imageAlt: "Raiela pool",
     },
     es: {
       name: "Raiela",
-      badge: "Novedad",
+      badge: "Piscina",
       description,
       imageAlt: "Piscina Raiela",
     },
     fr: {
       name: "Raiela",
-      badge: "Nouveauté",
+      badge: "Piscine",
       description,
       imageAlt: "Piscine Raiela",
+    },
+  };
+}
+
+function relaxSpaceCopy(): Record<Locale, ProductCopy> {
+  return {
+    pt: {
+      name: "Relax Space",
+      badge: "Novidade",
+      description: "Medidas 5,10 × 2,58 m\nProfundidade 1,40 m",
+      imageAlt: "Piscina Relax Space",
+    },
+    en: {
+      name: "Relax Space",
+      badge: "New",
+      description: "Dimensions 5.10 × 2.58 m\nDepth 1.40 m",
+      imageAlt: "Relax Space pool",
+    },
+    es: {
+      name: "Relax Space",
+      badge: "Novedad",
+      description: "Medidas 5,10 × 2,58 m\nProfundidad 1,40 m",
+      imageAlt: "Piscina Relax Space",
+    },
+    fr: {
+      name: "Relax Space",
+      badge: "Nouveauté",
+      description: "Dimensions 5,10 × 2,58 m\nProfondeur 1,40 m",
+      imageAlt: "Piscine Relax Space",
     },
   };
 }
@@ -439,6 +469,14 @@ export const PRODUCTS: Product[] = [
     imageSrc: `${modelImagePath}/Space.png?${modelImageVersion}`,
     imageFileName: "Space.png",
     copy: spaceCopy(),
+  },
+  {
+    id: "relax-space",
+    category: "piscinas",
+    imageSrc: `${modelImagePath}/Relax Space.png?${modelImageVersion}`,
+    imageFileName: "Relax Space.png",
+    isNew: true,
+    copy: relaxSpaceCopy(),
   },
   {
     id: "raiela",

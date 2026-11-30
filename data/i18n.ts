@@ -136,7 +136,13 @@ export type SiteCopy = {
     title: string;
     intro: string;
     ratingAria: string;
-    items: Array<{ id: string; name: string; location: string; quote: string }>;
+    items: Array<{
+      id: string;
+      name: string;
+      location: string;
+      quote: string;
+      showRating?: boolean;
+    }>;
   };
   leadForm: {
     sectionEyebrow: string;
@@ -204,6 +210,13 @@ export type SiteCopy = {
     label: string;
     prompt: string;
   };
+};
+
+const ruiTestimonial = {
+  id: "rui-vialonga",
+  name: "Rui",
+  location: "Vialonga",
+  showRating: false,
 };
 
 export const translations: Record<Locale, SiteCopy> = {
@@ -338,6 +351,11 @@ export const translations: Record<Locale, SiteCopy> = {
       ratingAria: "Avaliação de cinco estrelas",
       items: [
         {
+          ...ruiTestimonial,
+          quote:
+            "amigo André, continua assim, que só tens a ganhar com isso, impecável muito profissional",
+        },
+        {
           id: "carlos-mariana",
           name: "Filipe Santos",
           location: "Viseu",
@@ -433,7 +451,7 @@ export const translations: Record<Locale, SiteCopy> = {
           detail: "Venda e aconselhamento de piscinas em Portugal.",
         },
         {
-          value: 200,
+          value: 300,
           suffix: "+",
           label: "piscinas vendidas",
           detail: "Modelos adaptados a moradias, jardins e espaços exteriores.",
@@ -609,6 +627,11 @@ export const translations: Record<Locale, SiteCopy> = {
       ratingAria: "Five-star rating",
       items: [
         {
+          ...ruiTestimonial,
+          quote:
+            "André, my friend, keep it up. It can only do you good. Impeccable, very professional.",
+        },
+        {
           id: "carlos-mariana",
           name: "Carlos & Mariana",
           location: "Lisbon",
@@ -703,7 +726,7 @@ export const translations: Record<Locale, SiteCopy> = {
           detail: "Pool sales and advice in Portugal.",
         },
         {
-          value: 200,
+          value: 300,
           suffix: "+",
           label: "pools sold",
           detail: "Models adapted to homes, gardens and outdoor spaces.",
@@ -875,6 +898,11 @@ export const translations: Record<Locale, SiteCopy> = {
       ratingAria: "Valoración de cinco estrellas",
       items: [
         {
+          ...ruiTestimonial,
+          quote:
+            "Amigo André, sigue así, que solo puedes salir ganando. Impecable, muy profesional.",
+        },
+        {
           id: "carlos-mariana",
           name: "Carlos y Mariana",
           location: "Lisboa",
@@ -969,7 +997,7 @@ export const translations: Record<Locale, SiteCopy> = {
           detail: "Venta y asesoramiento de piscinas en Portugal.",
         },
         {
-          value: 200,
+          value: 300,
           suffix: "+",
           label: "piscinas vendidas",
           detail: "Modelos adaptados a viviendas, jardines y espacios exteriores.",
@@ -1141,6 +1169,11 @@ export const translations: Record<Locale, SiteCopy> = {
       ratingAria: "Évaluation cinq étoiles",
       items: [
         {
+          ...ruiTestimonial,
+          quote:
+            "Mon ami André, continue comme ça, tu as tout à y gagner. Impeccable, très professionnel.",
+        },
+        {
           id: "carlos-mariana",
           name: "Carlos et Mariana",
           location: "Lisbonne",
@@ -1235,7 +1268,7 @@ export const translations: Record<Locale, SiteCopy> = {
           detail: "Vente et conseil en piscines au Portugal.",
         },
         {
-          value: 200,
+          value: 300,
           suffix: "+",
           label: "piscines vendues",
           detail: "Modèles adaptés aux maisons, jardins et espaces extérieurs.",

@@ -68,20 +68,22 @@ export function Testimonials() {
                     strokeWidth={1.6}
                     className="text-cyan-300"
                   />
-                  <div
-                    className="flex gap-1 text-cyan-300"
-                    aria-label={t.testimonials.ratingAria}
-                  >
-                    {Array.from({ length: 5 }).map((_, starIndex) => (
-                      <Star
-                        key={starIndex}
-                        aria-hidden="true"
-                        size={15}
-                        strokeWidth={1.7}
-                        className="fill-current"
-                      />
-                    ))}
-                  </div>
+                  {testimonial.showRating !== false ? (
+                    <div
+                      className="flex gap-1 text-cyan-300"
+                      aria-label={t.testimonials.ratingAria}
+                    >
+                      {Array.from({ length: 5 }).map((_, starIndex) => (
+                        <Star
+                          key={starIndex}
+                          aria-hidden="true"
+                          size={15}
+                          strokeWidth={1.7}
+                          className="fill-current"
+                        />
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
                 <p className="mt-7 text-base leading-7 text-slate-100">
                   &ldquo;{testimonial.quote}&rdquo;

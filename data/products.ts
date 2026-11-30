@@ -278,25 +278,25 @@ function relaxSpaceCopy(): Record<Locale, ProductCopy> {
     pt: {
       name: "Relax Space",
       badge: "Novidade",
-      description: "Medidas 5,10 × 2,58 m\nProfundidade 1,40 m",
+      description: "Casco Piscina de Poliéster\nMed. ( 5.10 x 2.58 m )\nProfundidade 1.40 m",
       imageAlt: "Piscina Relax Space",
     },
     en: {
       name: "Relax Space",
       badge: "New",
-      description: "Dimensions 5.10 × 2.58 m\nDepth 1.40 m",
+      description: "Polyester pool shell\nDimensions (5.10 × 2.58 m)\nDepth 1.40 m",
       imageAlt: "Relax Space pool",
     },
     es: {
       name: "Relax Space",
       badge: "Novedad",
-      description: "Medidas 5,10 × 2,58 m\nProfundidad 1,40 m",
+      description: "Casco de piscina de poliéster\nMedidas (5,10 × 2,58 m)\nProfundidad 1,40 m",
       imageAlt: "Piscina Relax Space",
     },
     fr: {
       name: "Relax Space",
       badge: "Nouveauté",
-      description: "Dimensions 5,10 × 2,58 m\nProfondeur 1,40 m",
+      description: "Coque de piscine en polyester\nDimensions (5,10 × 2,58 m)\nProfondeur 1,40 m",
       imageAlt: "Piscine Relax Space",
     },
   };

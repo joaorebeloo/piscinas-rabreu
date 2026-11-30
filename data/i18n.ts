@@ -136,6 +136,12 @@ export type SiteCopy = {
     title: string;
     intro: string;
     ratingAria: string;
+    carousel: {
+      previous: string;
+      next: string;
+      pause: string;
+      play: string;
+    };
     items: Array<{
       id: string;
       name: string;
@@ -349,6 +355,12 @@ export const translations: Record<Locale, SiteCopy> = {
       title: "O que os nossos clientes dizem",
       intro: "",
       ratingAria: "Avaliação de cinco estrelas",
+      carousel: {
+        previous: "Testemunho anterior",
+        next: "Testemunho seguinte",
+        pause: "Pausar rotação automática",
+        play: "Retomar rotação automática",
+      },
       items: [
         {
           ...ruiTestimonial,
@@ -625,6 +637,12 @@ export const translations: Record<Locale, SiteCopy> = {
       title: "What our clients say",
       intro: "",
       ratingAria: "Five-star rating",
+      carousel: {
+        previous: "Previous testimonial",
+        next: "Next testimonial",
+        pause: "Pause automatic rotation",
+        play: "Resume automatic rotation",
+      },
       items: [
         {
           ...ruiTestimonial,
@@ -896,6 +914,12 @@ export const translations: Record<Locale, SiteCopy> = {
       title: "Lo que dicen nuestros clientes",
       intro: "",
       ratingAria: "Valoración de cinco estrellas",
+      carousel: {
+        previous: "Testimonio anterior",
+        next: "Testimonio siguiente",
+        pause: "Pausar rotación automática",
+        play: "Reanudar rotación automática",
+      },
       items: [
         {
           ...ruiTestimonial,
@@ -1167,6 +1191,12 @@ export const translations: Record<Locale, SiteCopy> = {
       title: "Ce que disent nos clients",
       intro: "",
       ratingAria: "Évaluation cinq étoiles",
+      carousel: {
+        previous: "Témoignage précédent",
+        next: "Témoignage suivant",
+        pause: "Mettre le défilement automatique en pause",
+        play: "Reprendre le défilement automatique",
+      },
       items: [
         {
           ...ruiTestimonial,

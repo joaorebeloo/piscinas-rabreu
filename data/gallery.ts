@@ -117,6 +117,87 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     },
   },
   {
+    id: "pool-garden-corner-steps",
+    category: "mounted",
+    imageSrc: "/images/fotos-piscinas/pool-garden-corner-steps.jpg",
+    copy: {
+      pt: {
+        title: "Piscina com escada de canto",
+        description: "Piscina retangular instalada num jardim com relva e terraço.",
+        imageAlt: "Piscina azul retangular com degraus num canto, rodeada por relva",
+      },
+      en: {
+        title: "Pool with corner steps",
+        description: "Rectangular pool installed in a garden with a lawn and terrace.",
+        imageAlt: "Rectangular blue pool with corner steps, surrounded by lawn",
+      },
+      es: {
+        title: "Piscina con escalera de esquina",
+        description: "Piscina rectangular instalada en un jardín con césped y terraza.",
+        imageAlt: "Piscina azul rectangular con escalones en una esquina y césped alrededor",
+      },
+      fr: {
+        title: "Piscine avec escalier d’angle",
+        description: "Piscine rectangulaire installée dans un jardin avec pelouse et terrasse.",
+        imageAlt: "Piscine bleue rectangulaire avec marches dans un angle, entourée de pelouse",
+      },
+    },
+  },
+  {
+    id: "pool-white-coping-terrace",
+    category: "mounted",
+    imageSrc: "/images/fotos-piscinas/pool-white-coping-terrace.jpg",
+    copy: {
+      pt: {
+        title: "Piscina com bordadura branca",
+        description: "Piscina com entrada arredondada instalada num terraço pavimentado.",
+        imageAlt: "Piscina azul com bordadura branca e uma boia amarela num terraço",
+      },
+      en: {
+        title: "Pool with white coping",
+        description: "Pool with a rounded entry installed on a paved terrace.",
+        imageAlt: "Blue pool with white coping and a yellow float on a paved terrace",
+      },
+      es: {
+        title: "Piscina con borde blanco",
+        description: "Piscina con entrada redondeada instalada en una terraza pavimentada.",
+        imageAlt: "Piscina azul con borde blanco y un flotador amarillo en una terraza",
+      },
+      fr: {
+        title: "Piscine avec margelles blanches",
+        description: "Piscine avec entrée arrondie installée sur une terrasse pavée.",
+        imageAlt: "Piscine bleue avec margelles blanches et bouée jaune sur une terrasse",
+      },
+    },
+  },
+  {
+    id: "pool-timber-deck",
+    category: "mounted",
+    imageSrc: "/images/fotos-piscinas/pool-timber-deck.jpg",
+    copy: {
+      pt: {
+        title: "Piscina com deck de madeira",
+        description: "Piscina com bordadura branca integrada num deck de madeira.",
+        imageAlt: "Piscina azul com deck de madeira e bancos no fundo",
+      },
+      en: {
+        title: "Pool with timber decking",
+        description: "Pool with white coping set into timber decking.",
+        imageAlt: "Blue pool with timber decking and benches in the background",
+      },
+      es: {
+        title: "Piscina con tarima de madera",
+        description: "Piscina con borde blanco integrada en una tarima de madera.",
+        imageAlt: "Piscina azul con tarima de madera y bancos al fondo",
+      },
+      fr: {
+        title: "Piscine avec terrasse en bois",
+        description: "Piscine avec margelles blanches intégrée à une terrasse en bois.",
+        imageAlt: "Piscine bleue avec terrasse en bois et bancs à l’arrière-plan",
+      },
+    },
+  },
+  {
     id: "pool-gravel-garden",
     category: "mounted",
     imageSrc: "/images/fotos-piscinas/pool-mounted-new-01.png",

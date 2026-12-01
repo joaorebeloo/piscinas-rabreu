@@ -415,7 +415,7 @@ export const translations: Record<Locale, SiteCopy> = {
           name: "João Lopes",
           location: "Louções",
           quote:
-            "Gostei da transparência do orçamento. O preço final correspondeu ao que tínhamos combinado e fiquei muito satisfeita com a compra.",
+            "Gostei da transparência do orçamento. O preço final correspondeu ao que tínhamos combinado e fiquei muito satisfeito com a compra.",
           showRating: false,
         },
         {
@@ -1034,7 +1034,7 @@ export const translations: Record<Locale, SiteCopy> = {
           name: "João Lopes",
           location: "Louções",
           quote:
-            "Me gustó la claridad del presupuesto. El precio final fue el que habíamos acordado y quedé muy satisfecha con la compra.",
+            "Me gustó la claridad del presupuesto. El precio final fue el que habíamos acordado y quedé muy satisfecho con la compra.",
           showRating: false,
         },
         {
@@ -1341,7 +1341,7 @@ export const translations: Record<Locale, SiteCopy> = {
           name: "João Lopes",
           location: "Louções",
           quote:
-            "J’ai apprécié la clarté du devis. Le prix final correspondait à ce que nous avions convenu et je suis très satisfaite de mon achat.",
+            "J’ai apprécié la clarté du devis. Le prix final correspondait à ce que nous avions convenu et je suis très satisfait de mon achat.",
           showRating: false,
         },
         {

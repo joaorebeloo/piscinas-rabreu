@@ -404,13 +404,6 @@ export const translations: Record<Locale, SiteCopy> = {
             "A equipa ajudou-nos a escolher o modelo certo para o jardim. O resultado ficou elegante e muito fácil de manter.",
         },
         {
-          id: "marta-luis-conde-cover-heating",
-          name: "Marta e Luís Conde",
-          location: "Oeiras",
-          quote:
-            "A cobertura e o sistema de aquecimento fizeram diferença. Usamos a piscina durante muito mais tempo e com menos manutenção.",
-        },
-        {
           id: "joao-lopes-loucoes",
           name: "João Lopes",
           location: "Louções",
@@ -716,13 +709,6 @@ export const translations: Record<Locale, SiteCopy> = {
             "The team helped us choose the right model for the garden. The result is elegant and very easy to maintain.",
         },
         {
-          id: "marta-luis-conde-cover-heating",
-          name: "Marta & Luís Conde",
-          location: "Oeiras",
-          quote:
-            "The cover and heating system made a real difference. We use the pool for much longer and with less maintenance.",
-        },
-        {
           id: "joao-lopes-loucoes",
           name: "João Lopes",
           location: "Louções",
@@ -1023,13 +1009,6 @@ export const translations: Record<Locale, SiteCopy> = {
             "El equipo nos ayudó a elegir el modelo adecuado para el jardín. El resultado quedó elegante y muy fácil de mantener.",
         },
         {
-          id: "marta-luis-conde-cover-heating",
-          name: "Marta y Luís Conde",
-          location: "Oeiras",
-          quote:
-            "La cubierta y el sistema de calefacción marcaron la diferencia. Usamos la piscina durante mucho más tiempo y con menos mantenimiento.",
-        },
-        {
           id: "joao-lopes-loucoes",
           name: "João Lopes",
           location: "Louções",
@@ -1328,13 +1307,6 @@ export const translations: Record<Locale, SiteCopy> = {
           location: "Lisbonne",
           quote:
             "L'équipe nous a aidés à choisir le bon modèle pour le jardin. Le résultat est élégant et très facile à entretenir.",
-        },
-        {
-          id: "marta-luis-conde-cover-heating",
-          name: "Marta et Luís Conde",
-          location: "Oeiras",
-          quote:
-            "La couverture et le système de chauffage ont tout changé. Nous utilisons la piscine beaucoup plus longtemps et avec moins d'entretien.",
         },
         {
           id: "joao-lopes-loucoes",

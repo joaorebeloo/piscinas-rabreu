@@ -99,7 +99,11 @@ export function Testimonials() {
                         strokeWidth={1.6}
                         className="text-cyan-300"
                       />
-                      {testimonial.showRating !== false ? (
+                      {testimonial.exampleLabel ? (
+                        <span className="rounded-full border border-amber-300/40 bg-amber-300/10 px-3 py-1 text-sm font-semibold text-amber-200">
+                          {testimonial.exampleLabel}
+                        </span>
+                      ) : testimonial.showRating !== false ? (
                         <div
                           className="flex gap-1 text-cyan-300"
                           aria-label={copy.ratingAria}

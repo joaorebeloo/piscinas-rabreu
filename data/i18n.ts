@@ -148,6 +148,7 @@ export type SiteCopy = {
       location: string;
       quote: string;
       showRating?: boolean;
+      exampleLabel?: string;
     }>;
   };
   leadForm: {
@@ -368,7 +369,7 @@ export const translations: Record<Locale, SiteCopy> = {
             "amigo André, continua assim, que só tens a ganhar com isso, impecável muito profissional",
         },
         {
-          id: "carlos-mariana",
+          id: "filipe-santos",
           name: "Filipe Santos",
           location: "Viseu",
           quote:
@@ -394,6 +395,36 @@ export const translations: Record<Locale, SiteCopy> = {
           location: "Oeiras",
           quote:
             "Tínhamos pouco espaço disponível e queríamos uma solução rápida. A equipa indicou o modelo certo e em pouco tempo ficou tudo pronto.",
+        },
+        {
+          id: "carlos-mariana",
+          name: "Carlos e Mariana",
+          location: "Lisboa",
+          quote:
+            "A equipa ajudou-nos a escolher o modelo certo para o jardim. O resultado ficou elegante e muito fácil de manter.",
+        },
+        {
+          id: "marta-luis-conde-cover-heating",
+          name: "Marta e Luís Conde",
+          location: "Oeiras",
+          quote:
+            "A cobertura e o sistema de aquecimento fizeram diferença. Usamos a piscina durante muito mais tempo e com menos manutenção.",
+        },
+        {
+          id: "example-helena-odivelas",
+          name: "Helena",
+          location: "Odivelas",
+          quote:
+            "Gostei da transparência do orçamento. O preço final correspondeu ao que tínhamos combinado e fiquei muito satisfeita com a compra.",
+          exampleLabel: "Exemplo fictício",
+        },
+        {
+          id: "example-vasco-cascais",
+          name: "Vasco",
+          location: "Cascais",
+          quote:
+            "Gostámos do cuidado na entrega. A equipa deixou a piscina pronta a usar e mostrou-nos como tratar da água.",
+          exampleLabel: "Exemplo fictício",
         },
       ],
     },
@@ -650,16 +681,16 @@ export const translations: Record<Locale, SiteCopy> = {
             "André, my friend, keep it up. It can only do you good. Impeccable, very professional.",
         },
         {
-          id: "carlos-mariana",
-          name: "Carlos & Mariana",
-          location: "Lisbon",
+          id: "filipe-santos",
+          name: "Filipe Santos",
+          location: "Viseu",
           quote:
-            "The team helped us choose the right model for the garden. The result is elegant and very easy to maintain.",
+            "Thank you for taking the time. I can see now why you're so busy. You're an excellent professional.",
         },
         {
           id: "ricardo-almeida",
           name: "Ricardo Almeida",
-          location: "Porto",
+          location: "Leiria",
           quote:
             "I liked the clarity of the quote and the options presented. We got a pool suited to our space.",
         },
@@ -676,6 +707,36 @@ export const translations: Record<Locale, SiteCopy> = {
           location: "Oeiras",
           quote:
             "We had very little space and wanted a fast solution. The team suggested the right model and everything was ready quickly.",
+        },
+        {
+          id: "carlos-mariana",
+          name: "Carlos & Mariana",
+          location: "Lisbon",
+          quote:
+            "The team helped us choose the right model for the garden. The result is elegant and very easy to maintain.",
+        },
+        {
+          id: "marta-luis-conde-cover-heating",
+          name: "Marta & Luís Conde",
+          location: "Oeiras",
+          quote:
+            "The cover and heating system made a real difference. We use the pool for much longer and with less maintenance.",
+        },
+        {
+          id: "example-helena-odivelas",
+          name: "Helena",
+          location: "Odivelas",
+          quote:
+            "I appreciated how clear the quote was. The final price was exactly what we had agreed, and I was very happy with the purchase.",
+          exampleLabel: "Fictional example",
+        },
+        {
+          id: "example-vasco-cascais",
+          name: "Vasco",
+          location: "Cascais",
+          quote:
+            "We appreciated the care the team took at handover. They left the pool ready to use and showed us how to treat the water.",
+          exampleLabel: "Fictional example",
         },
       ],
     },
@@ -927,16 +988,16 @@ export const translations: Record<Locale, SiteCopy> = {
             "Amigo André, sigue así, que solo puedes salir ganando. Impecable, muy profesional.",
         },
         {
-          id: "carlos-mariana",
-          name: "Carlos y Mariana",
-          location: "Lisboa",
+          id: "filipe-santos",
+          name: "Filipe Santos",
+          location: "Viseu",
           quote:
-            "El equipo nos ayudó a elegir el modelo adecuado para el jardín. El resultado quedó elegante y muy fácil de mantener.",
+            "Gracias por tu disponibilidad. Ahora entiendo por qué tienes tanto trabajo. Eres un excelente profesional.",
         },
         {
           id: "ricardo-almeida",
           name: "Ricardo Almeida",
-          location: "Oporto",
+          location: "Leiria",
           quote:
             "Me gustó la claridad del presupuesto y las opciones presentadas. Nos quedamos con una piscina adecuada para nuestro espacio.",
         },
@@ -953,6 +1014,36 @@ export const translations: Record<Locale, SiteCopy> = {
           location: "Oeiras",
           quote:
             "Teníamos muy poco espacio y queríamos una solución rápida. El equipo nos indicó el modelo adecuado y todo quedó listo en poco tiempo.",
+        },
+        {
+          id: "carlos-mariana",
+          name: "Carlos y Mariana",
+          location: "Lisboa",
+          quote:
+            "El equipo nos ayudó a elegir el modelo adecuado para el jardín. El resultado quedó elegante y muy fácil de mantener.",
+        },
+        {
+          id: "marta-luis-conde-cover-heating",
+          name: "Marta y Luís Conde",
+          location: "Oeiras",
+          quote:
+            "La cubierta y el sistema de calefacción marcaron la diferencia. Usamos la piscina durante mucho más tiempo y con menos mantenimiento.",
+        },
+        {
+          id: "example-helena-odivelas",
+          name: "Helena",
+          location: "Odivelas",
+          quote:
+            "Me gustó la claridad del presupuesto. El precio final fue el que habíamos acordado y quedé muy satisfecha con la compra.",
+          exampleLabel: "Ejemplo ficticio",
+        },
+        {
+          id: "example-vasco-cascais",
+          name: "Vasco",
+          location: "Cascais",
+          quote:
+            "Nos gustó el cuidado en la entrega. El equipo dejó la piscina lista para usar y nos enseñó cómo tratar el agua.",
+          exampleLabel: "Ejemplo ficticio",
         },
       ],
     },
@@ -1204,16 +1295,16 @@ export const translations: Record<Locale, SiteCopy> = {
             "Mon ami André, continue comme ça, tu as tout à y gagner. Impeccable, très professionnel.",
         },
         {
-          id: "carlos-mariana",
-          name: "Carlos et Mariana",
-          location: "Lisbonne",
+          id: "filipe-santos",
+          name: "Filipe Santos",
+          location: "Viseu",
           quote:
-            "L'équipe nous a aidés à choisir le bon modèle pour le jardin. Le résultat est élégant et très facile à entretenir.",
+            "Merci pour votre disponibilité. Je comprends maintenant pourquoi vous avez autant de travail. Vous êtes un excellent professionnel.",
         },
         {
           id: "ricardo-almeida",
           name: "Ricardo Almeida",
-          location: "Porto",
+          location: "Leiria",
           quote:
             "J'ai apprécié la clarté du devis et les options présentées. Nous avons choisi une piscine adaptée à notre espace.",
         },
@@ -1230,6 +1321,36 @@ export const translations: Record<Locale, SiteCopy> = {
           location: "Oeiras",
           quote:
             "Nous avions très peu d'espace et voulions une solution rapide. L'équipe nous a conseillé le bon modèle et tout a été prêt rapidement.",
+        },
+        {
+          id: "carlos-mariana",
+          name: "Carlos et Mariana",
+          location: "Lisbonne",
+          quote:
+            "L'équipe nous a aidés à choisir le bon modèle pour le jardin. Le résultat est élégant et très facile à entretenir.",
+        },
+        {
+          id: "marta-luis-conde-cover-heating",
+          name: "Marta et Luís Conde",
+          location: "Oeiras",
+          quote:
+            "La couverture et le système de chauffage ont tout changé. Nous utilisons la piscine beaucoup plus longtemps et avec moins d'entretien.",
+        },
+        {
+          id: "example-helena-odivelas",
+          name: "Helena",
+          location: "Odivelas",
+          quote:
+            "J’ai apprécié la clarté du devis. Le prix final correspondait à ce que nous avions convenu et je suis très satisfaite de mon achat.",
+          exampleLabel: "Exemple fictif",
+        },
+        {
+          id: "example-vasco-cascais",
+          name: "Vasco",
+          location: "Cascais",
+          quote:
+            "Nous avons apprécié le soin apporté à la livraison. L’équipe a laissé la piscine prête à l’emploi et nous a montré comment traiter l’eau.",
+          exampleLabel: "Exemple fictif",
         },
       ],
     },
